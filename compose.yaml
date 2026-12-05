@@ -1,0 +1,9 @@
+services:
+  postgres:
+    image: 'postgres:19'
+    environment:
+      - 'POSTGRES_DB=auditchain'
+      - 'POSTGRES_PASSWORD=secret'
+      - 'POSTGRES_USER=audit'
+    ports:
+      - '5432'
