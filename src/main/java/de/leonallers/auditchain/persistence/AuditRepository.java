@@ -1,4 +1,4 @@
-package de.leonallers.auditchain.persistance;
+package de.leonallers.auditchain.persistence;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 

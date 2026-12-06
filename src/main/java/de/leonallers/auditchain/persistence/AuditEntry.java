@@ -1,4 +1,4 @@
-package de.leonallers.auditchain.persistance;
+package de.leonallers.auditchain.persistence;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
